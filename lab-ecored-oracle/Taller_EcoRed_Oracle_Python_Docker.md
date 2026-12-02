@@ -1,4 +1,4 @@
-# Taller. Integración de una aplicación web con Oracle Autonomous Database, Python y Docker
+# Taller. Integración de una aplicación web con Oracle Autonomous Database, Python y Docker - Elsy Gissel Beltran Tique
 
 **Caso:** EcoRed Circular | **Nivel:** segundo semestre de Ingeniería de Software | **Duración estimada:** 2 horas, con herramientas instaladas.
 
@@ -171,6 +171,7 @@ code .
 ```
 
 ### Paso 2.2. Identificar los archivos
+<img width="681" height="157" alt="image" src="https://github.com/user-attachments/assets/7b830657-d51e-48e4-abe1-a92644ebe1cf" />
 
 ```text
 ecored-oracle/
@@ -200,6 +201,7 @@ Copy-Item .env.example .env
 ```
 
 Abre `.env` y reemplaza los valores de ejemplo:
+<img width="1915" height="336" alt="image" src="https://github.com/user-attachments/assets/ade7ea89-35eb-460b-891a-1f42748f9734" />
 
 ```dotenv
 DB_USER=ECORED
